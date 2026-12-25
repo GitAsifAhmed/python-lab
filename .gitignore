@@ -7,3 +7,5 @@ __pycache__/
 
 ds_digital/
 *.TTF
+
+*.db
